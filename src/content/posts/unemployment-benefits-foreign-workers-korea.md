@@ -3,7 +3,6 @@ title: 'Korea Unemployment Benefits for Foreign Workers'
 description: 'Can a foreign worker claim Korean unemployment benefit? Coverage by visa comes first, then 180 insured days, then the 120–270 day table — in that order.'
 category: employment
 publishDate: 2026-11-29
-draft: true
 updatedDate: 2026-11-29
 tags: [employment, unemployment, insurance, benefits]
 tracked: [unemployment-benefit-daily-cap, unemployment-benefit-daily-floor-8h, minimum-wage, unemployment-benefit-insured-days, unemployment-benefit-claim-period]
