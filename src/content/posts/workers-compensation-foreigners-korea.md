@@ -3,7 +3,6 @@ title: 'Workers’ Compensation in Korea for Foreigners'
 description: 'Injured at work in Korea? Separate the treatment claim, the wage-replacement benefit, the employer’s reporting duty and your immigration position.'
 category: insurance
 publishDate: 2026-11-30
-draft: true
 updatedDate: 2026-11-30
 tags: [insurance, injury, compensation, employment]
 tracked: [injury-leave-benefit-rate]
