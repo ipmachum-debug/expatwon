@@ -3,7 +3,6 @@ title: 'Unpaid Wages: 14 Days, 25 Days, and Getting Paid'
 description: 'Three clocks run on an unpaid wage claim and people collapse them into one. The employer’s deadline, the labour office’s processing period, and payment.'
 category: employment
 publishDate: 2026-12-01
-draft: true
 updatedDate: 2026-12-01
 tags: [employment, wages, enforcement, insolvency]
 tracked: [substitute-payment-claim-period, substitute-payment-cap-former-employee, substitute-payment-cap-current-employee]

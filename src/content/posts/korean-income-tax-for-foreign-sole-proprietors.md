@@ -3,7 +3,6 @@ title: 'Income Tax for Foreign Sole Proprietors in Korea'
 description: 'Your business bank account is not your tax return. Revenue is not profit, withdrawals are not salary, and buying stock is not always this year’s expense.'
 category: business
 publishDate: 2026-12-03
-draft: true
 updatedDate: 2026-12-03
 tags: [business, tax, sole-proprietor, bookkeeping, hometax]
 tracked: [vat-simplified-threshold, no-filing-penalty-rate, double-entry-bookkeeping-thresholds]

@@ -3,7 +3,6 @@ title: 'May Filing in Korea: Who Has To, and What It Costs'
 description: 'Withholding, year-end settlement and the May return are three different things. Which income is already finally settled decides whether you file at all.'
 category: business
 publishDate: 2026-12-02
-draft: true
 updatedDate: 2026-12-02
 tags: [business, tax, freelancing, hometax, filing]
 tracked: [no-filing-penalty-rate, departure-income-tax-filing-deadline, foreign-short-term-resident-5-of-10-rule]
