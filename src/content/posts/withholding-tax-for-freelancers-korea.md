@@ -3,7 +3,6 @@ title: 'Freelance Income in Korea: Who Withholds What'
 description: 'Deducting 3.3% is the small part. The payer still has three separate obligations, on three different deadlines, and doing one does not do the others.'
 category: business
 publishDate: 2026-12-04
-draft: true
 updatedDate: 2026-12-04
 tags: [business, tax, freelancing, payroll, hometax]
 sources:
