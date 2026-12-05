@@ -1,0 +1,19 @@
+{
+  "key": "joint-certificate-banking-validity",
+  "label": "Joint certificate (공동인증서) for banking — validity period",
+  "unit": "years from issuance",
+  "type": "schedule",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "The free personal certificate issued for banking, credit card and insurance use. General-purpose and business certificates are separate products with their own fees and terms.",
+  "why": "The one-year cycle is why a certificate that worked for last January's year-end settlement can be dead by the next one. Renewal is usually only offered before expiry; after it, the route is reissuance.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 1,
+      "display": "1 year",
+      "source": "KFTC joint certificate guidance (yeskey.or.kr)",
+      "note": "Check the expiry date the certificate itself displays rather than counting from memory."
+    }
+  ]
+}

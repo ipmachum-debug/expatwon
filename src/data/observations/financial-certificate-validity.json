@@ -1,0 +1,19 @@
+{
+  "key": "financial-certificate-validity",
+  "label": "Financial certificate (금융인증서) — validity period",
+  "unit": "years from issuance",
+  "type": "schedule",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "The standard personal financial certificate issued through KFTC and participating banks, stored in KFTC's cloud and unlocked with a six-digit PIN. Business and special-purpose certificates follow their own terms.",
+  "why": "Three years is long enough to forget when it started. The certificate can outlive the phone number, residence card or device it was verified against, and it is those, not the expiry date, that usually block access when the time comes.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 3,
+      "display": "3 years",
+      "source": "KFTC financial certificate guidance (yeskey.or.kr)",
+      "note": "Renewal options depend on the service settings; a changed phone number or identity record can still require re-verification."
+    }
+  ]
+}

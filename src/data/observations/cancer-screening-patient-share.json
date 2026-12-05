@@ -1,0 +1,19 @@
+{
+  "key": "cancer-screening-patient-share",
+  "label": "National cancer screening — patient contribution",
+  "unit": "% of the designated screening cost",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Eligible NHIS members receiving designated national cancer screening for stomach, liver, breast and lung cancer. Designated colorectal and cervical screening is fully covered, and lower-income categories can be fully covered. Optional sedation and tests outside the designated programme are charged separately.",
+  "why": "The general health screening is free, so people assume the cancer screening booked alongside it is too. Most of it is close to free, not free, and the add-ons the clinic offers on the same morning are not covered at all.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 10,
+      "display": "10%",
+      "source": "National Cancer Screening Implementation Standards (Ministry of Health and Welfare notice)",
+      "note": "Colorectal and cervical cancer screening fully covered for eligible members under the same standards."
+    }
+  ]
+}

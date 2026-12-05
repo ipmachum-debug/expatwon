@@ -1,0 +1,19 @@
+{
+  "key": "health-exam-omission-penalty-employer",
+  "label": "Employer failing to conduct a required general health examination — administrative penalty, first violation",
+  "unit": "KRW per affected employee",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "An employer that does not conduct the general health examination required for its employees under the Occupational Safety and Health Act. Rises to ₩200,000 for a second violation and ₩300,000 for a third, counted per employee.",
+  "why": "Counted per employee, which is why an employer with a factory floor of foreign workers has a real reason to put them on the screening list — and why a missed examination the employer never arranged is not the employee's refusal.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 100000,
+      "display": "₩100,000",
+      "source": "Ministry of Employment and Labor 1350 FAQ on employer failure to conduct required examinations (Occupational Safety and Health Act Enforcement Decree penalty schedule)",
+      "note": "Second violation ₩200,000, third or later ₩300,000, per affected employee. Taken from the ministry's published guidance; compare with the current decree schedule."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "key": "health-exam-refusal-penalty-employee",
+  "label": "Employee refusing a required workplace health examination — administrative penalty, first violation",
+  "unit": "KRW",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "An employee who refuses a health examination the employer is required to conduct under the Occupational Safety and Health Act. Rises to ₩100,000 for a second violation and ₩150,000 for a third. It does not apply to a regional NHIS member or dependent who simply skips an ordinary screening.",
+  "why": "The penalty exists, but only inside the workplace-examination obligation. Read loosely it becomes 'everyone is fined for skipping their checkup', which is not the rule; read too narrowly it becomes 'screening is always optional', which for an employee it is not.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 50000,
+      "display": "₩50,000",
+      "source": "Ministry of Employment and Labor 1350 FAQ on employee refusal of required examinations (Occupational Safety and Health Act Enforcement Decree penalty schedule)",
+      "note": "Second violation ₩100,000, third or later ₩150,000. Taken from the ministry's published guidance; compare with the current decree schedule."
+    }
+  ]
+}

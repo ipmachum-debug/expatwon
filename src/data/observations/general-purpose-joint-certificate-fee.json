@@ -1,0 +1,19 @@
+{
+  "key": "general-purpose-joint-certificate-fee",
+  "label": "General-purpose personal joint certificate — annual fee",
+  "unit": "KRW per year, VAT included",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "The paid general-purpose (범용) personal joint certificate as published by an issuing bank. The free banking, card and insurance certificate costs nothing, and business and tax-invoice certificates are priced separately.",
+  "why": "The fee is the cue to stop and ask whether the free banking certificate already covers the transaction. Many people buy the paid one by default at the issuance screen without needing it.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 4400,
+      "display": "₩4,400",
+      "source": "Korea Development Bank certification centre, as published",
+      "note": "One institution's published price for its personal general-purpose certificate, not a statutory fee."
+    }
+  ]
+}
