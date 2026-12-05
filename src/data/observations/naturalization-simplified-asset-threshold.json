@@ -1,0 +1,19 @@
+{
+  "key": "naturalization-simplified-asset-threshold",
+  "label": "Simplified naturalization — financial asset or property evidence of livelihood",
+  "unit": "KRW, held by the applicant or a household member sharing their livelihood",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Simplified naturalization, including marriage-based applications: financial assets, owned real estate or a rental deposit at or above this amount, with an employment or prospective-employment certificate as another alternative.",
+  "why": "Half the general figure, and the reason a marriage-based applicant living in a home with a modest jeonse or wolse deposit may already hold the evidence without moving money around.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 30000000,
+      "display": "₩30 million",
+      "source": "Nationality Act Enforcement Rules (livelihood evidence for simplified naturalization)",
+      "note": "Submitting the evidence does not decide livelihood capability; the review still assesses it."
+    }
+  ]
+}

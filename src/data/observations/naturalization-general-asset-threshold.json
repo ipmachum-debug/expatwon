@@ -1,0 +1,19 @@
+{
+  "key": "naturalization-general-asset-threshold",
+  "label": "General naturalization — financial asset or property evidence of livelihood",
+  "unit": "KRW, held by the applicant or a household member sharing their livelihood",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "One of several alternative ways to show livelihood capability for general naturalization: financial assets, owned real estate or a rental deposit at or above this amount. An income certificate at or above the previous year's per-capita GNI is another alternative. Not a fee, and not a requirement to hold cash.",
+  "why": "Read as a price for citizenship or a required bank balance, it is neither. It is one door among several, and a borrowed balance shown to get through it is the kind of thing the review is built to catch.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 60000000,
+      "display": "₩60 million",
+      "source": "Nationality Act Enforcement Rules (livelihood evidence for general naturalization)",
+      "note": "Alternatives: income at least the previous year's per-capita GNI, or other evidence the Ministry of Justice accepts."
+    }
+  ]
+}

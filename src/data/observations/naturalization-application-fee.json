@@ -1,0 +1,19 @@
+{
+  "key": "naturalization-application-fee",
+  "label": "Naturalization application fee",
+  "unit": "KRW per principal applicant",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "The administrative fee for a naturalization application, subject to the exceptions in the rules. Translation, apostille, consular authentication and foreign document costs are separate and often larger.",
+  "why": "The only payment to the state in the process. Everything else that looks like a price — the ₩60m or ₩30m — is evidence, not a charge.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 300000,
+      "display": "₩300,000",
+      "source": "Nationality Act Enforcement Rules art. 18",
+      "note": "Exceptions apply."
+    }
+  ]
+}
