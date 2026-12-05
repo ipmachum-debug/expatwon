@@ -1,0 +1,19 @@
+{
+  "key": "virtual-asset-tax-basic-deduction",
+  "label": "Virtual asset income — annual basic deduction",
+  "unit": "KRW per year",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "Annual net virtual-asset income of a resident under the planned framework, once per year across all exchanges and wallets, not per coin or per platform.",
+  "why": "It is netted against the year's total, which is why a ₩10m sale can owe nothing and a run of small profits can owe something.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 2500000,
+      "display": "₩2,500,000",
+      "source": "Income Tax Act (virtual asset other income) and NTS virtual asset taxation guidance",
+      "note": "Planned framework; applies from the start date in virtual-asset-tax-start."
+    }
+  ]
+}

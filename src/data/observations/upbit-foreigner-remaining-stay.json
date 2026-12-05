@@ -1,0 +1,18 @@
+{
+  "key": "upbit-foreigner-remaining-stay",
+  "label": "Upbit foreign resident verification — minimum remaining permitted stay",
+  "unit": "days of permitted stay left at submission",
+  "type": "schedule",
+  "check": "quarterly",
+  "appliesTo": "Foreign residents completing Upbit's customer verification with a residence card, permanent resident card or domestic residence report card, as published in Upbit's support centre. A platform rule, not a statute.",
+  "why": "A pending extension is not remaining stay. Someone mid-renewal can be turned away with years in Korea behind them, and the fix is the updated stay record, not a second application.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 30,
+      "display": "30 days",
+      "source": "Upbit support centre — foreign resident customer verification",
+      "note": "The same guidance asks for a residence certificate issued within 90 days and describes review of about five business days."
+    }
+  ]
+}

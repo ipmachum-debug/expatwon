@@ -1,0 +1,19 @@
+{
+  "key": "one-home-exemption-price-threshold",
+  "label": "One-household, one-home capital gains exemption — selling-price threshold",
+  "unit": "KRW selling price",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "A qualifying one-household, one-home sale by a Korean tax resident who meets the holding (and where required, residence) period. Below it, the qualifying gain is fully exempt; above it, the share of the gain matching the excess price is taxed. It is a price, not a profit allowance.",
+  "why": "Read as a ₩1.2bn profit allowance, it is not one; read as a blanket rule for any sale under ₩1.2bn, it skips every other condition. For a foreign owner the condition most often missed is the one in neither reading — residence on the disposal date.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 1200000000,
+      "display": "₩1.2 billion",
+      "source": "Income Tax Act art. 89; Enforcement Decree arts. 156 (high-value home) and 160 (proportional calculation)",
+      "note": "Proportional taxation above the threshold: gain × (price − ₩1.2bn) ÷ price."
+    }
+  ]
+}

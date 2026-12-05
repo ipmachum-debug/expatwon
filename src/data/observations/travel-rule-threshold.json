@@ -1,0 +1,19 @@
+{
+  "key": "travel-rule-threshold",
+  "label": "Virtual asset Travel Rule — transfer value threshold",
+  "unit": "KRW per transfer",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "Transfers between virtual asset service providers, where sender and recipient information must travel with the transfer. Exchanges apply their own extra checks below it, especially for personal wallets and overseas platforms.",
+  "why": "A transfer under the threshold is not free of checks, and one over it can fail for reasons unrelated to the amount — an unsupported destination or an unverified wallet owner.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 1000000,
+      "display": "₩1,000,000",
+      "source": "Act on Reporting and Using Specified Financial Transaction Information and its Enforcement Decree",
+      "note": "Equivalent value at the time of transfer."
+    }
+  ]
+}

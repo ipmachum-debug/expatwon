@@ -1,0 +1,19 @@
+{
+  "key": "property-capital-gains-basic-deduction",
+  "label": "Real estate capital gains — annual basic deduction",
+  "unit": "KRW per year, per asset group",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Taxable real estate disposals in a calendar year, applied once per year to the real-estate group rather than once per sale. Unregistered transfers do not get it.",
+  "why": "Small against a property gain, which is the point: it barely moves a taxable sale, so a sale that is taxable needs cash set aside regardless.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 2500000,
+      "display": "₩2,500,000",
+      "source": "Income Tax Act art. 103",
+      "note": "Separate from the ₩2.5m deduction for overseas stock gains, which is its own group."
+    }
+  ]
+}

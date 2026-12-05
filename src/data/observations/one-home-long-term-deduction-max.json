@@ -1,0 +1,19 @@
+{
+  "key": "one-home-long-term-deduction-max",
+  "label": "Special long-term holding deduction for a qualifying one-home — maximum combined rate",
+  "unit": "% of the taxable gain",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "The taxable part of a qualifying high-value one-home sale by a resident, built from holding years and residence years (up to 40% each, at 4% a year from three years). Non-residents generally cannot use the special one-home table.",
+  "why": "Half of the maximum comes from living in the home, not owning it. An owner who bought, moved abroad and rented the flat out keeps the holding half and loses the residence half — and the amendment passed on 2 December 2026 moves the structure further toward actual residence.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 80,
+      "display": "Up to 80%",
+      "source": "Income Tax Act art. 95 (special one-home table), framework in force on the review date",
+      "note": "An Income Tax Act amendment passed by the National Assembly on 2 December 2026 revises the housing long-term holding deduction; promulgation, the new limits and transitional rules not confirmed at review."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "key": "virtual-asset-tax-combined-rate",
+  "label": "Virtual asset income — combined national and local rate",
+  "unit": "% of taxable income after the basic deduction",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "Resident virtual-asset transfer and lending income under the planned framework: 20% national income tax plus 2% local income tax, applied after the basic deduction.",
+  "why": "Applied to net taxable income, not to sale proceeds. The common mistake runs in both directions — 22% of the whole withdrawal, or nothing because the money never left the exchange.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 22,
+      "display": "22%",
+      "source": "Income Tax Act (virtual asset other income) and NTS virtual asset taxation guidance",
+      "note": "Planned framework; applies from the start date in virtual-asset-tax-start."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "key": "virtual-asset-tax-start",
+  "label": "Virtual asset income tax — scheduled start",
+  "unit": "calendar year taxation begins (1 January)",
+  "type": "schedule",
+  "check": "annual",
+  "checkMonth": 12,
+  "appliesTo": "Income from transferring or lending virtual assets, taxed as separately taxed other income once the regime begins. It does not decide the tax treatment of crypto received as pay, as business income, or by gift or inheritance, which follow their own rules.",
+  "why": "The start has been pushed back three times — 2022 to 2023, to 2025, to 2027 — and the 2 December 2026 vote moves it again. Until the amended text is promulgated, the law in force still says 2027; a reader planning around 2029 is planning around a bill.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 2029,
+      "display": "1 January 2029 (passed, not yet promulgated)",
+      "source": "Income Tax Act amendment passed by the National Assembly on 2 December 2026, as reported; NTS guidance still describes 1 January 2027 under the December 2024 amendment",
+      "note": "Recheck at promulgation. The same amendment is reported to add a three-year loss carryforward and to move the transitional valuation date."
+    }
+  ]
+}
