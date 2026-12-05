@@ -1,0 +1,19 @@
+{
+  "key": "pension-early-withdrawal-tax-rate",
+  "label": "Pension account non-pension withdrawal — tax rate on credited contributions and earnings",
+  "unit": "% including local income tax",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Contributions that received a tax credit, and investment earnings, withdrawn outside the pension payment rules — taxed as other income. Contributions that never received a credit are excluded when documented, and deferred severance pay in an IRP follows retirement income rules instead.",
+  "why": "Applied to the whole account balance by nearly everyone who estimates it, which overstates the tax. And it sits exactly level with the top credit rate, so a top-band contributor who withdraws early merely unwinds the credit — while a 13.2% contributor ends up paying more on the way out than they saved going in.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 16.5,
+      "display": "16.5%",
+      "source": "National Tax Service — pension and non-pension withdrawal tax rates",
+      "note": "15% national plus local income tax."
+    }
+  ]
+}

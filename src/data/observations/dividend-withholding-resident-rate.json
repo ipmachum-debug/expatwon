@@ -1,0 +1,19 @@
+{
+  "key": "dividend-withholding-resident-rate",
+  "label": "Dividend withholding — ordinary Korean corporate dividends to a resident",
+  "unit": "% including local income tax",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Korean tax residents receiving ordinary dividends. Non-residents start from 22% before any treaty reduction, and qualifying dividends from designated high-dividend companies can be taxed separately from 2026 to 2029.",
+  "why": "Withholding is the start of the calculation, not the end: above the financial-income threshold the year is reopened under comprehensive taxation, so the 15.4% taken at payment is not necessarily the final bill.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 15.4,
+      "display": "15.4%",
+      "source": "National Tax Service — resident and non-resident withholding rates",
+      "note": "14% national plus local income tax."
+    }
+  ]
+}

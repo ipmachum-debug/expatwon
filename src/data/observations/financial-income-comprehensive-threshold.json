@@ -1,0 +1,19 @@
+{
+  "key": "financial-income-comprehensive-threshold",
+  "label": "Financial income — threshold for comprehensive taxation",
+  "unit": "KRW of interest and dividends per year",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Interest and dividend income combined, for a Korean tax resident. Above it, financial income is folded into the comprehensive return alongside employment and business income.",
+  "why": "The line at which withholding stops being final. Investors who stack bank interest and dividends cross it without noticing, because each payment was already taxed when it arrived.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 20000000,
+      "display": "₩20,000,000",
+      "source": "Income Tax Act — comprehensive taxation of financial income",
+      "note": "Recorded at the date this site first verified it."
+    }
+  ]
+}

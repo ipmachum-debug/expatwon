@@ -1,0 +1,19 @@
+{
+  "key": "overseas-stock-gains-basic-deduction",
+  "label": "Stock capital gains — annual basic deduction",
+  "unit": "KRW per year",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "One deduction per year for the combined domestic and overseas taxable stock gains category — not one per brokerage account or per market. Overseas shares are taxed only where the seller has kept a Korean domicile or residence continuously for five years up to the disposal.",
+  "why": "Multiplied in people's heads by the number of accounts they hold. And for foreign residents the more important figure is the five-year continuous-residence condition sitting in front of it, which decides whether there is anything to deduct from.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 2500000,
+      "display": "₩2,500,000",
+      "source": "National Tax Service — stock capital gains calculation",
+      "note": "Ordinary overseas shares are then taxed at 20% national, 22% with local income tax."
+    }
+  ]
+}

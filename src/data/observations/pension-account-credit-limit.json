@@ -1,0 +1,19 @@
+{
+  "key": "pension-account-credit-limit",
+  "label": "Pension account tax credit — combined annual contribution limit",
+  "unit": "KRW per year",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Pension savings and IRP contributions together. Pension savings alone is capped at ₩6,000,000 inside this figure — the ₩9,000,000 is a combined ceiling, not a further ₩9m on top. Credit rates are 16.5% or 13.2% including local tax, by income band.",
+  "why": "The headline ₩1,485,000 benefit is this limit times 16.5%, and it gets quoted as a refund. It is a ceiling on a credit, which needs tax liability to set it against — and for anyone on the foreign-worker flat rate, ordinary credits do not reach the flat-taxed salary at all.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 9000000,
+      "display": "₩9,000,000",
+      "source": "Income Tax Act art. 59-3",
+      "note": "Pension savings alone ₩6,000,000. Special arrangements such as matured-ISA transfers carry their own rules."
+    }
+  ]
+}
