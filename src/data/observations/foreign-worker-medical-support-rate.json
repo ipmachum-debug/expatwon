@@ -1,0 +1,19 @@
+{
+  "key": "foreign-worker-medical-support-rate",
+  "label": "Medical support for foreign workers and other underserved groups — share of eligible medical costs covered",
+  "unit": "% of eligible medical costs",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Eligible hospitalisation and surgery costs at participating institutions for people who cannot get benefits through existing coverage: foreign workers and their spouses and children under 18, marriage immigrants without Korean nationality and their children, refugee applicants and their children. Eligible meals are supported at 80%. Excluded items and costs above the limit are the patient's.",
+  "why": "The 10% patient share is the floor, not the bill. Once the support limit or excluded items come in, a patient can owe far more than a tenth.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 90,
+      "display": "90%",
+      "source": "HIRA guidance on the foreign worker medical support calculation, and Bokjiro 2026 programme guidance",
+      "note": "Patient pays 10% of eligible medical costs and 20% of eligible meals."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "key": "foreign-worker-medical-support-limit",
+  "label": "Medical support for foreign workers and other underserved groups — ordinary limit",
+  "unit": "KRW per episode",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "The ordinary support ceiling per treatment episode under the programme. Higher amounts need further review, with a further regional approval step above ₩6 million a year in HIRA's published framework.",
+  "why": "Read alongside the 90% rate: on a ₩5 million eligible bill the 90% would be ₩4.5 million, but the ordinary approval stops at the limit.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 3000000,
+      "display": "₩3 million",
+      "source": "HIRA guidance on the foreign worker medical support calculation",
+      "note": "Additional review for larger costs; annual threshold ₩6 million with regional approval above it."
+    }
+  ]
+}

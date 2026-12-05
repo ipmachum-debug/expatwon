@@ -1,0 +1,19 @@
+{
+  "key": "emergency-welfare-financial-asset-1p",
+  "label": "Emergency welfare — financial asset threshold, one-person household",
+  "unit": "KRW",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "The 2026 financial asset test for emergency welfare other than housing support: a living reserve plus a ₩6 million allowance, rising with household size (four people ₩12,494,000). Property is tested separately by region.",
+  "why": "Small enough that ordinary savings can cross it, which is why the asset test, not the income test, is often the one that decides an application.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 8564000,
+      "display": "₩8,564,000",
+      "source": "Ministry of Health and Welfare 2026 emergency welfare guidance",
+      "note": "2026 figures. Housing support uses a different threshold."
+    }
+  ]
+}

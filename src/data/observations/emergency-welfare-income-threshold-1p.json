@@ -1,0 +1,19 @@
+{
+  "key": "emergency-welfare-income-threshold-1p",
+  "label": "Emergency welfare — monthly income threshold, one-person household",
+  "unit": "KRW per month",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "The 2026 national emergency welfare income test, set at 75% of the standard median income; higher for larger households (two people ₩3,149,469 · three ₩4,019,277 · four ₩4,871,054). Recognised household income, not the amount arriving in one account.",
+  "why": "It resets each January with the median income. An article read in 2027 with 2026 figures can tell someone they fail a test they now pass.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 1923179,
+      "display": "₩1,923,179",
+      "source": "Ministry of Health and Welfare 2026 emergency welfare guidance (75% of the 2026 standard median income)",
+      "note": "2026 figures; check the new year's standard median income from January 2027."
+    }
+  ]
+}

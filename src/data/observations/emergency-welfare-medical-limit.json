@@ -1,0 +1,19 @@
+{
+  "key": "emergency-welfare-medical-limit",
+  "label": "Emergency welfare medical assistance — ordinary support limit",
+  "unit": "KRW per support",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Eligible patients under the Emergency Welfare Support Act, including the foreign national categories in Enforcement Decree art. 1-2, for approved hospitalisation or surgery costs. Settled with the hospital rather than paid to the patient. Normally one-time for the crisis; additional support needs committee review.",
+  "why": "It is a ceiling on approved eligible costs, not a sum paid out. A ₩5 million bill with ₩3 million approved still leaves ₩2 million to find — and the support only exists if it was requested before discharge.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 3000000,
+      "display": "₩3 million",
+      "source": "Emergency Welfare Support Act and 2026 Ministry of Health and Welfare / Bokjiro emergency welfare guidance",
+      "note": "Bokjiro 2026 guidance asks for the request to the local authority by three days before discharge."
+    }
+  ]
+}
