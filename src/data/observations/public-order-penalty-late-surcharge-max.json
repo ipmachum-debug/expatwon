@@ -1,0 +1,19 @@
+{
+  "key": "public-order-penalty-late-surcharge-max",
+  "label": "Unpaid administrative penalty — maximum late-payment surcharge",
+  "unit": "% of the original penalty",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Administrative penalties (과태료) under the Act on the Regulation of Violations of Public Order: 3% at the deadline, then 1.2% a month for up to 60 months. Driver-based traffic payments (범칙금) run on a different schedule — a 20% increase after the first ten days, then court proceedings.",
+  "why": "Small penalties get ignored because they are small. Five years later a ₩70,000 camera penalty is ₩122,500, and compulsory collection can run alongside it — leaving the country does not stop either.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 75,
+      "display": "75%",
+      "source": "Act on the Regulation of Violations of Public Order art. 24",
+      "note": "3% + 1.2% × 60 months."
+    }
+  ]
+}

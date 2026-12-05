@@ -1,0 +1,19 @@
+{
+  "key": "lease-renewal-increase-cap",
+  "label": "Rent and deposit increase cap — protected renewal and in-term adjustment",
+  "unit": "% of the existing rent or deposit",
+  "type": "rate",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "A renewal made by exercising the tenant's statutory right, and increases claimed during an existing lease — not a new lease, and not a renewal negotiated independently without exercising the right. A local ordinance can set a lower ceiling, and no increase may be claimed within a year of the last one.",
+  "why": "Read as the landlord's annual entitlement, when it is a ceiling the tenant may negotiate below. And read as a cap on every Korean rental, when it binds only the protected renewal — which is why the first question is which kind of renewal you are in, not what 5% of your rent comes to.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 5,
+      "display": "5%",
+      "source": "Housing Lease Protection Act arts. 6-3 and 7",
+      "note": "The statutory right can be exercised once, for a further two years, by a request that reaches the landlord six to two months before expiry."
+    }
+  ]
+}

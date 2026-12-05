@@ -1,0 +1,19 @@
+{
+  "key": "speeding-camera-penalty-minor",
+  "label": "Speed camera administrative penalty — passenger car, up to 20 km/h over",
+  "unit": "KRW, administrative penalty (과태료)",
+  "type": "amount",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "An ordinary passenger car on an ordinary road. Bands above it are ₩70,000 (20–40 km/h over), ₩100,000 (40–60) and ₩130,000 (over 60); school zones, protection areas and extreme speeding carry different consequences. The driver-based payment for the same minor offence is ₩30,000.",
+  "why": "The ₩10,000 gap to the driver-based payment is what tempts people into converting — and the conversion records the offence against a named driver, can add points and, through the online route, cannot be undone.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 40000,
+      "display": "₩40,000",
+      "source": "Korean National Police Agency — eFine administrative penalty schedule",
+      "note": "Recorded at the date this site first verified it."
+    }
+  ]
+}
