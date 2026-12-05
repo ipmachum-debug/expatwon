@@ -19,3 +19,4 @@ Format, one per line, inside the table:
 
 | in this guide | restore this link | where |
 | --- | --- | --- |
+| kakaobank-toss-bank-kbank-for-foreigners | korean-crypto-exchanges-foreigners | K bank section, after the Upbit paragraph — the full exchange guide |

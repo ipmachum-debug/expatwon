@@ -1,9 +1,9 @@
 ---
 title: 'KakaoBank vs Toss Bank vs K bank for Foreigners (2026)'
-description: 'Only one Korean internet bank opens accounts for foreigners today: Toss Bank''s ARC KYC, KakaoBank and K bank launch timelines, and the FX-account trap.'
+description: 'Toss Bank and, since 1 Dec 2026, K bank open accounts to foreign residents. ARC checks, KakaoBank''s plans, the FX-account trap and the Upbit question.'
 category: banking
 publishDate: 2026-08-25
-updatedDate: 2026-08-25
+updatedDate: 2026-12-05
 tags: [banking, internet-banks, toss-bank, kakaobank, k-bank, ARC]
 sources:
   - label: 'Newspim — Toss Bank becomes the first internet-only bank to open accounts for foreigners (May 2022)'
@@ -12,7 +12,9 @@ sources:
     url: 'https://www.newspim.com/news/view/20230918000655'
   - label: 'Financial News — KakaoBank foreigner services (accounts, check card, remittance) launching in Q4 2026'
     url: 'https://www.fnnews.com/news/202608211556116209'
-  - label: 'NewDaily — K bank entering the foreigner market with AI screen translation, targeting September 2026'
+  - label: 'Yonhap News Agency — K bank launches banking for foreign residents, 1 December 2026'
+    url: 'https://www.yna.co.kr/view/AKR20261201123600002'
+  - label: 'NewDaily — K bank entering the foreigner market with AI screen translation, targeting September 2026 (the earlier plan)'
     url: 'https://biz.newdaily.co.kr/site/data/html/2026/07/23/2026072300125.html'
   - label: 'Toss Bank — foreign-currency account terms (17 currencies; eligibility: Korean-national residents)'
     url: 'https://tossbank.com/product-service/fx/account'
@@ -22,51 +24,63 @@ affiliate: false
 revisions:
   - date: 2026-08-25
     change: 'Published'
+  - date: 2026-12-05
+    change: 'K bank launched foreign-resident banking on 1 December 2026: status, comparison table, timeline and FAQ updated. KakaoBank details are still as verified in August 2026.'
 keyFacts:
-  - { label: 'Open to foreigners now', value: 'Toss Bank only' }
-  - { label: 'K bank launch', value: 'Sept 2026 (planned)' }
-  - { label: 'KakaoBank launch', value: 'Q4 2026 (planned)' }
+  - { label: 'Open to foreigners now', value: 'Toss Bank, K bank' }
+  - { label: 'K bank launch', value: 'Live since 1 Dec 2026' }
+  - { label: 'KakaoBank launch', value: 'Q4 2026 (planned, as of Aug)' }
   - { label: 'FX accounts today', value: 'Korean nationals only' }
 faq:
   - question: 'Which Korean internet bank can a foreigner actually join right now?'
-    answer: 'As of August 2026, Toss Bank is the only one of the three that has been operating remote first-account opening for registered foreigners, using real-time ARC authenticity verification built with the KFTC and the Ministry of Justice since 2023. KakaoBank has announced foreigner services (account, check card, remittance) for Q4 2026, and K bank is targeting September 2026 at the earliest — both are plans, not live products.'
+    answer: 'Two of the three. Toss Bank has offered remote first-account opening to registered foreigners since 2022, with real-time ARC authenticity verification built with the KFTC and the Ministry of Justice since 2023. K bank launched banking for foreign residents aged 17 or older, from about 200 countries, on 1 December 2026. KakaoBank had announced foreigner services for Q4 2026 when this guide was last verified for it in August.'
   - question: 'Can foreigners use Toss Bank''s 100%-preferential foreign-currency account?'
     answer: 'Not currently. Toss Bank''s FX account — 17 currencies with a 100% exchange-rate preference — is open to Korean-national residents aged 14 or older holding a Toss Bank won account, and overseas Koreans are also excluded. Being able to open a Toss Bank account as a foreigner and being able to use its FX products are two different questions.'
-  - question: 'If K bank opens accounts to foreigners, can I trade crypto on Upbit?'
-    answer: 'Not automatically. Upbit uses K bank accounts for real-name deposit verification, but the exchange applies its own customer and identity policies on top of the bank''s. A bank allowing foreigner accounts does not by itself grant foreigners access to won-market crypto trading — evaluate the two eligibility gates separately.'
+  - question: 'K bank now opens accounts to foreigners. Can I trade crypto on Upbit?'
+    answer: 'Not automatically. Upbit uses K bank accounts for real-name deposit verification, but the real-name connection is a separate approval and Upbit applies its own customer and identity policies on top of the bank''s. Opening an ordinary K bank account does not by itself grant won-market crypto trading — confirm both gates separately.'
   - question: 'Can foreigners get credit loans from Korean internet banks?'
     answer: 'Largely no, for now. Toss Bank''s foreigner services have covered deposits, transfers, ATM and check cards while unsecured credit lending has remained restricted, and no official source confirms general credit loans are open to foreigners in 2026. Automated underwriting leans on NICE/KCB files and verifiable Korean income — exactly where foreign thin-filers are weakest.'
 ---
+<div class="callout callout-note">
+  <p class="callout-title">Update, 5 December 2026 — K bank is now open to foreign residents</p>
+  <p>On 1 December 2026 K bank launched banking for eligible foreign
+  residents: applicants aged 17 or older from about 200 countries can open an
+  account in the K bank app with accepted foreign-resident ID and additional
+  identity verification, in Korean or English. Ordinary accounts, savings,
+  check cards and some sole-proprietor business accounts are included, and
+  K bank has said overseas remittance for foreign customers will follow in
+  the first quarter of 2027. An ordinary K bank account still does not by
+  itself enable Upbit's real-name banking — that needs separate confirmation.
+  KakaoBank details below are as verified in August 2026.</p>
+</div>
+
 Before comparing Korea's three internet-only banks for foreigners, one
-fact has to be set straight: **as of August 2026, KakaoBank, Toss Bank
-and K bank do not offer anywhere near the same level of service to
-foreign customers.**
+fact has to be set straight: **KakaoBank, Toss Bank and K bank do not
+offer anywhere near the same level of service to foreign customers.**
 
 <figure class="figure hero">
   <p class="figure-title">Where the three internet banks stand for foreigners</p>
-  <p class="figure-sub">As of August 2026 — this is a moving picture, not a settled one</p>
+  <p class="figure-sub">K bank updated 5 December 2026; KakaoBank as of August 2026</p>
   <div class="check-card">
     <div class="check-row ok"><span class="mark"></span><span><strong>Toss Bank</strong> — open to foreign residents today</span></div>
-    <div class="check-row miss"><span class="mark"></span><span><strong>K bank</strong> — launch planned for September 2026</span></div>
+    <div class="check-row ok"><span class="mark"></span><span><strong>K bank</strong> — open to foreign residents since 1 December 2026</span></div>
     <div class="check-row miss"><span class="mark"></span><span><strong>KakaoBank</strong> — launch planned for Q4 2026</span></div>
     <div class="check-result">Foreign-currency accounts remain Korean-nationals-only across all three, so an internet bank is a second account — not your main one.</div>
   </div>
 </figure>
 
 
-Only one of the three has actually been operating remote first-account
-opening for registered foreigners: **Toss Bank**, which launched
+Until December 2026 only one of the three had been operating remote
+first-account opening for registered foreigners: **Toss Bank**, which launched
 foreigner account opening in May 2022 — a first among Korean internet
 banks — and connected real-time Alien Registration Card authenticity
 verification with the Korea Financial Telecommunications & Clearings
 Institute (KFTC) and the Ministry of Justice in 2023.
 
-KakaoBank, meanwhile, has scheduled its foreigner package — account
-opening, check card, overseas remittance, multilingual support — for
-**Q4 2026**. K bank is targeting **September 2026 at the earliest** for
-foreigner remote account opening and check cards, led by an AI
-screen-translation feature. Comparing the three as finished foreigner
-products is simply premature.
+K bank followed on **1 December 2026**, later than its September target.
+KakaoBank had scheduled its foreigner package — account opening, check
+card, overseas remittance, multilingual support — for **Q4 2026** when
+last verified in August.
 
 So for a foreigner, choosing an internet bank is not "which app is
 nicer." It is: **which bank can I actually join today, and once inside,
@@ -81,11 +95,11 @@ which products am I actually allowed to use?**
     <div class="flow-arrow"></div>
     <div class="flow-node"><strong>March 2025 — mobile ARC in banking</strong><span class="sub">Government allows account opening with the mobile Alien Registration Card at participating banks</span></div>
     <div class="flow-arrow"></div>
-    <div class="flow-node"><strong>September 2026 — K bank (planned)</strong><span class="sub">Remote account opening + check card, AI screen translation; "earliest September, within the year"</span></div>
+    <div class="flow-node"><strong>1 December 2026 — K bank opens</strong><span class="sub">Remote account opening for foreign residents aged 17+, about 200 nationalities, Korean and English; remittance planned for Q1 2027</span></div>
     <div class="flow-arrow"></div>
     <div class="flow-node"><strong>Q4 2026 — KakaoBank (planned)</strong><span class="sub">Account, check card (October target), overseas remittance, multilingual AI services</span></div>
   </div>
-  <figcaption class="figcap">Plans are plans until the terms are published. When the KakaoBank and K bank products go live, the details that matter are eligibility by visa, the KYC path, limited-account rules and remittance pricing — this guide will be re-verified then.</figcaption>
+  <figcaption class="figcap">Plans are plans until the terms are published. K bank's are now live; when KakaoBank's product goes live, the details that matter are eligibility by visa, the KYC path, limited-account rules and remittance pricing — this guide will be re-verified then.</figcaption>
 </figure>
 
 ## The hard part of remote foreigner banking is not OCR — it is identity verification
@@ -112,13 +126,13 @@ mobile ARC in an app is not the same as being able to open a foreigner
 account at that bank.** KakaoBank supports the former today; the latter
 arrives with its Q4 product.
 
-## Where the three banks actually stand (August 2026)
+## Where the three banks actually stand
 
-| | Toss Bank | KakaoBank | K bank |
+| | Toss Bank | KakaoBank (Aug 2026) | K bank (Dec 2026) |
 | --- | --- | --- | --- |
-| Foreigner remote first account | **Available** | Q4 2026 (planned) | Sept 2026 at the earliest (planned) |
-| ARC-based verification | In operation | In preparation | In preparation |
-| Check card | Available to foreigner account holders | October 2026 target | Planned |
+| Foreigner remote first account | **Available** | Q4 2026 (planned) | **Available since 1 Dec 2026** |
+| ARC-based verification | In operation | In preparation | In operation, with additional verification |
+| Check card | Available to foreigner account holders | October 2026 target | Available |
 | Credit loans for foreigners | Restricted | Not yet offered | Not yet offered |
 | FX account | **Korean nationals only** | Korean nationals only | To be confirmed at launch |
 | Branches | None | None | None |
@@ -175,13 +189,14 @@ pricing.
 
 ## K bank: the Upbit connection is not what it looks like
 
-K bank's plan — foreigner remote accounts and check cards from
-September 2026 at the earliest, with AI screen translation lowering the
-language barrier — makes it the second mover in this market.
+K bank's foreigner banking went live on 1 December 2026 — accounts,
+savings, check cards and some sole-proprietor business accounts, with
+remittance promised for the first quarter of 2027 — making it the second
+mover in this market.
 
-One preemptive correction, because it will be the first question many
-readers ask: **K bank accepting foreigner accounts would not
-automatically let foreigners trade won-market crypto on Upbit**, even
+The first question many readers ask: **K bank accepting foreigner
+accounts does not automatically let foreigners trade won-market crypto
+on Upbit**, even
 though Upbit uses K bank for real-name deposit accounts. The exchange
 applies its own customer-identity and foreigner policies on top of the
 bank's. Bank eligibility and exchange eligibility are separate gates —
@@ -211,8 +226,8 @@ verification chain.
 A related structural point: remote KYC often uses **an existing
 account at another bank** as a supplementary check. A newly arrived
 foreigner may have no such account — which is precisely why Toss Bank's
-2022 launch mattered: it could serve as a *first* Korean account. When
-the KakaoBank and K bank products launch, the single most important
+2022 launch mattered: it could serve as a *first* Korean account. For
+K bank now, and KakaoBank when it launches, the single most important
 spec to check is whether they can, too — or whether they assume a
 pre-existing Korean bank relationship.
 
@@ -269,16 +284,15 @@ first ones.
 
 ## The second half of 2026 is the inflection point
 
-The takeaway is not a ranking. It is that **August 2026 is the last
-moment of a one-player market**: Toss Bank has run foreigner remote
-onboarding essentially alone since 2022, and both challengers arrive
-within months.
+The takeaway is not a ranking. **The one-player market ended on
+1 December 2026**: Toss Bank ran foreigner remote onboarding essentially
+alone from 2022, K bank has now joined it, and KakaoBank is next.
 
 <div class="callout callout-note">
   <p class="callout-title">📌 This guide updates</p>
   <p>This page is maintained as a living comparison, not a fixed
-  scoreboard. When KakaoBank's and K bank's foreigner products actually
-  launch, we will re-verify eligible visas, KYC paths, limited-account
+  scoreboard. K bank's launch is reflected above; as KakaoBank's foreigner
+  product launches and K bank's terms settle, we will re-verify eligible visas, KYC paths, limited-account
   rules, card and remittance pricing — and only then does the real
   three-way comparison begin. Check the "last verified" date above.</p>
 </div>

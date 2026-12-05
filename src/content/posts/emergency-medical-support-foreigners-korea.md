@@ -7,7 +7,7 @@ updatedDate: 2026-12-31
 slot: am
 draft: true
 tags: [insurance, medical-bills, emergency-welfare, foreign-workers, healthcare]
-tracked: [emergency-welfare-medical-limit, emergency-welfare-income-threshold-1p, emergency-welfare-financial-asset-1p, foreign-worker-medical-support-rate, foreign-worker-medical-support-limit]
+tracked: [emergency-welfare-medical-limit, emergency-welfare-income-threshold-1p, emergency-welfare-financial-asset-1p, foreign-worker-medical-support-rate, foreign-worker-medical-support-limit, emergency-medical-advance-repayment-months]
 lastVerified: 2026-12-05
 sources:
   - label: 'Korea Law Information Center — Emergency Welfare Support Act (art. 3 no duplicate support; art. 5 eligibility; art. 5-2 foreign nationals; art. 7 applications; art. 9 types of support)'
@@ -18,16 +18,18 @@ sources:
     url: 'https://www.mohw.go.kr/'
   - label: 'Bokjiro — 2026 service entries for emergency welfare medical assistance (WLF00003179: ₩3 million limit, request by three days before discharge) and medical support for foreign workers and other underserved groups (WLF00003256: target groups, application at participating institutions)'
     url: 'https://www.bokjiro.go.kr/'
-  - label: 'Health Insurance Review and Assessment Service — foreign worker medical support: 90% of eligible medical costs, 80% of meals, ₩3 million per episode, ₩6 million annual threshold'
+  - label: 'Health Insurance Review and Assessment Service — foreign worker medical support (90% of eligible medical costs, 80% of meals, ₩3 million per episode with the hospital''s own review above it, regional approval above ₩6 million a year) and the emergency medical expense advance payment system'
     url: 'https://www.hira.or.kr/'
   - label: 'Seoul Metropolitan Government — medical support for foreign workers, updated 6 March 2026'
     url: 'https://news.seoul.go.kr/welfare/archives/255894'
   - label: 'Gyeonggi Provincial Medical Center — foreign worker medical support procedure, including evidence of employment within the preceding two years'
-    url: 'https://www.medical.or.kr/'
+    url: 'https://medical.or.kr/'
   - label: 'Incheon Metropolitan City — medical support for foreign workers'
     url: 'https://www.incheon.go.kr/'
-  - label: 'Korea Law Information Center — Emergency Medical Service Act (duty not to refuse or avoid emergency care)'
+  - label: 'Korea Law Information Center — Emergency Medical Service Act (duty not to refuse or avoid emergency care; art. 22 advance payment of unpaid emergency medical costs)'
     url: 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%91%EA%B8%89%EC%9D%98%EB%A3%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0'
+  - label: 'Korea Law Information Center — Emergency Medical Service Act Enforcement Decree (arts. 20–21: advance payment claims and instalment repayment)'
+    url: 'https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%91%EA%B8%89%EC%9D%98%EB%A3%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9'
   - label: 'Ministry of Health and Welfare call centre 129'
     url: 'https://www.129.go.kr/'
   - label: 'National Health Insurance Service'
@@ -40,7 +42,7 @@ revisions:
     change: 'Published'
 keyFacts:
   - { label: 'Emergency welfare', value: 'Named foreigners, up to ₩3m' }
-  - { label: 'Foreign worker support', value: '90% of eligible, ₩3m/episode' }
+  - { label: 'Foreign worker support', value: '90%; ₩3m/episode before review' }
   - { label: 'Deadline', value: 'Ask before discharge' }
   - { label: 'Emergency', value: 'Call 119 first' }
 faq:
@@ -49,7 +51,7 @@ faq:
   - question: 'Does an F-5 or a job here make me eligible?'
     answer: 'Not by itself. Emergency welfare depends on falling within a listed category and passing crisis, income and asset tests. Visa status answers a different question.'
   - question: 'How much does each programme pay?'
-    answer: 'Emergency welfare medical assistance is ordinarily up to ₩3 million of approved eligible costs. The foreign worker programme ordinarily covers 90% of eligible medical costs and 80% of eligible meals, up to ₩3 million per episode. Both are settled with the hospital, and neither pays excluded items.'
+    answer: 'Emergency welfare medical assistance is ordinarily up to ₩3 million of approved eligible costs. The foreign worker programme ordinarily covers 90% of eligible medical costs and 80% of eligible meals, with ₩3 million per episode as the ordinary limit; above it the hospital''s own review applies, and above ₩6 million a year the city or province must approve. Both are settled with the hospital, and neither pays excluded items.'
   - question: 'Can I apply after I leave hospital?'
     answer: 'For emergency welfare, treat that as no. Bokjiro''s 2026 guidance asks for the request to reach the local authority by three days before discharge. Tell the hospital social worker as soon as you know you cannot pay.'
   - question: 'Can I combine both programmes for ₩6 million?'
@@ -259,8 +261,9 @@ outpatient care tied to the admission or surgery.
 | --- | --- |
 | Eligible medical costs | {{fig:foreign-worker-medical-support-rate}} supported, 10% patient |
 | Eligible meals | 80% supported, 20% patient |
-| Limit per episode | {{fig:foreign-worker-medical-support-limit}} |
-| Beyond that | Further review; regional approval above ₩6m a year |
+| Ordinary limit per episode | {{fig:foreign-worker-medical-support-limit}} |
+| Total bill above ₩3m per episode | The hospital's own review |
+| Support above ₩6m a year | Separate city or province approval |
 
 Three hypothetical bills:
 
@@ -269,10 +272,10 @@ Three hypothetical bills:
 | Eligible medical | ₩2,000,000 | ₩5,000,000 | ₩2,500,000 |
 | Eligible meals | — | — | ₩200,000 |
 | Excluded items | — | — | ₩500,000 |
-| Support | ₩1,800,000 | ₩3,000,000 (90% would be ₩4.5m) | ₩2,410,000 |
+| Support | ₩1,800,000 | ₩3,000,000 if only the ordinary limit is approved (90% would be ₩4.5m) | ₩2,410,000 |
 | Patient pays | ₩200,000 | ₩2,000,000 | ₩790,000 |
 
-The 10% is a floor. The limit and excluded items — upgraded rooms, certain
+The 10% is a floor. The ordinary limit is not an absolute cap — larger bills go to review — but plan only on what has actually been approved. The limit and excluded items — upgraded rooms, certain
 non-covered treatment — are what push the share up. Ask for the itemised bill
 (진료비 세부내역서) before working out what you owe.
 
@@ -287,6 +290,42 @@ At a participating hospital, staff interview and assess you, confirm the
 treatment and eligible costs, and handle the reimbursement with the
 government. Paying privately first does not create a right to the same amount
 later.
+
+## If you cannot pay for emergency care right now
+
+There is a third mechanism, and it is a different kind of thing:
+응급의료비 미수금 대지급제도, the emergency medical expense advance payment
+system. It does not reduce your bill. It pays it now and collects later.
+
+If an emergency patient cannot pay eligible emergency costs at the time, the
+hospital can claim them from the Health Insurance Review and Assessment Service
+(HIRA). After review, HIRA pays the hospital and later recovers the amount from
+the patient or another legally responsible person. It covers qualifying
+emergency treatment and eligible emergency transport — visiting an emergency
+department does not by itself qualify.
+
+| | Emergency welfare | Foreign worker support | Advance payment |
+| --- | --- | --- | --- |
+| Nature | Welfare support | Medical cost support | Paid now, repaid later |
+| Ordinary limit | ₩3m | ₩3m per episode | Recognised unpaid emergency costs |
+| Where | Local welfare office | Participating hospital | The hospital that treated you |
+| Repay it? | No, when properly granted | No, when properly granted | Yes |
+| Key tests | Crisis, income, assets | Outside existing coverage | Emergency, cannot pay at the time |
+
+Under art. 21 of the Emergency Medical Service Act Enforcement Decree, you can
+apply to repay in instalments over {{fig:emergency-medical-advance-repayment-months}}.
+₩2.4 million over 48 months is ₩50,000 a month of principal, in a simple
+equal-instalment reading. The legal basis is art. 22 of the Act and arts. 20–21
+of the Decree.
+
+Ask billing or the medical social worker:
+
+응급의료비 미수금 대지급제도를 이용할 수 있는지 확인해 주세요.
+
+*Please check whether I can use the emergency medical expense advance payment
+system.*
+
+It helps when you cannot pay today. It is still a debt.
 
 ## Combining, and what else exists
 

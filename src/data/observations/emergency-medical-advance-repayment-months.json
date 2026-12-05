@@ -1,0 +1,19 @@
+{
+  "key": "emergency-medical-advance-repayment-months",
+  "label": "Emergency medical expense advance payment — maximum instalment repayment period",
+  "unit": "months",
+  "type": "schedule",
+  "check": "annual",
+  "checkMonth": 1,
+  "appliesTo": "Repayment of emergency medical costs that HIRA advanced to a hospital under the emergency medical expense advance payment system (응급의료비 미수금 대지급), where instalments are applied for and approved. The advance is a debt, not support: the patient or other legally responsible person repays it.",
+  "why": "The advance looks like help with the bill and is easy to mistake for a grant. The instalment period is what makes it manageable — ₩2.4 million over 48 months is ₩50,000 a month of principal — but it is still owed.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "value": 48,
+      "display": "Up to 48 months",
+      "source": "Emergency Medical Service Act art. 22; Enforcement Decree arts. 20–21",
+      "note": "Instalments on application. Eligibility requires qualifying emergency treatment and inability to pay at the time; an emergency room visit alone does not establish it."
+    }
+  ]
+}
