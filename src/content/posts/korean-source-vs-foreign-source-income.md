@@ -3,7 +3,6 @@ title: 'Korean-Source or Foreign-Source: Where the Line Is'
 description: 'A US employer paying into a US account for work done in Seoul is not foreign-source income. Source follows the income, not the flag next to the bank.'
 category: business
 publishDate: 2026-12-05
-draft: true
 updatedDate: 2026-12-05
 tags: [business, tax, residence, remote-work, treaty]
 tracked: [foreign-short-term-resident-5-of-10-rule]
