@@ -3,7 +3,6 @@ title: 'Taxed Twice? The Foreign Tax Credit in Korea'
 description: 'Korea credits foreign tax against Korean tax — up to a limit set by a formula. Pay ₩3m abroad and the credit this year may be ₩2m, not ₩3m.'
 category: business
 publishDate: 2026-12-06
-draft: true
 updatedDate: 2026-12-06
 tags: [business, tax, residence, treaty, investing]
 tracked: [foreign-tax-credit-carryforward-years, foreign-short-term-resident-5-of-10-rule]
