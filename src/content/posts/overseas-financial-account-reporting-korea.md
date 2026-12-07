@@ -3,7 +3,6 @@ title: 'Overseas Account Reporting: The June Deadline'
 description: 'One month-end above ₩500 million combined, and a June report is due — even if the account earned nothing and the money never came to Korea.'
 category: business
 publishDate: 2026-12-07
-draft: true
 updatedDate: 2026-12-07
 tags: [business, tax, residence, investing, reporting]
 tracked: [overseas-account-reporting-threshold, overseas-account-nonreporting-penalty]
