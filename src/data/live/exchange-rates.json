@@ -3,51 +3,51 @@
     "label": "Korea Eximbank — 환율 API (AP01), 매매기준율 / reference rate",
     "url": "https://www.koreaexim.go.kr/ir/HPHKIR019M01"
   },
-  "quotedOn": "2026-12-07",
-  "fetchedAt": "2026-12-07T12:23:25.464Z",
+  "quotedOn": "2026-12-08",
+  "fetchedAt": "2026-12-08T13:48:28.403Z",
   "rates": {
     "AUD": {
-      "krw": 866.85,
+      "krw": 865.8,
       "per": 1,
       "name": "호주 달러"
     },
     "CAD": {
-      "krw": 925.82,
+      "krw": 922.75,
       "per": 1,
       "name": "캐나다 달러"
     },
     "CNH": {
-      "krw": 197.55,
+      "krw": 197.2,
       "per": 1,
       "name": "위안화"
     },
     "EUR": {
-      "krw": 1425.78,
+      "krw": 1429.56,
       "per": 1,
       "name": "유로"
     },
     "GBP": {
-      "krw": 1710.84,
+      "krw": 1709.43,
       "per": 1,
       "name": "영국 파운드"
     },
     "IDR": {
-      "krw": 7.16,
+      "krw": 7.15,
       "per": 100,
       "name": "인도네시아 루피아"
     },
     "JPY": {
-      "krw": 819.7,
+      "krw": 820.1,
       "per": 100,
       "name": "일본 옌"
     },
     "THB": {
-      "krw": 38.76,
+      "krw": 38.84,
       "per": 1,
       "name": "태국 바트"
     },
     "USD": {
-      "krw": 1317.3,
+      "krw": 1315.2,
       "per": 1,
       "name": "미국 달러"
     }
