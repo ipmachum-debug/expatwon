@@ -3,7 +3,6 @@ title: 'Korean Tax Certificates: Which One, and Where'
 description: 'Six documents, similar English names, different facts. 납세증명서 proves you owe nothing — not what you earned. And one of them is not issued until July.'
 category: business
 publishDate: 2026-12-08
-draft: true
 updatedDate: 2026-12-08
 tags: [business, tax, hometax, documents, residence]
 sources:

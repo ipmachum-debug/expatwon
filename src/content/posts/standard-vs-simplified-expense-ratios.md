@@ -3,7 +3,6 @@ title: 'Expense Ratios: When Korea Estimates Your Costs'
 description: 'A 68% expense rate is not a 68% refund, and the two rates are not a menu. Which one applies is decided by your industry code, not by which looks better.'
 category: business
 publishDate: 2026-12-09
-draft: true
 updatedDate: 2026-12-09
 tags: [business, tax, freelancing, bookkeeping, sole-proprietor]
 tracked: [simple-expense-rate-revenue-thresholds, double-entry-bookkeeping-thresholds]
