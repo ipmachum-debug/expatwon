@@ -5,7 +5,6 @@ category: banking
 publishDate: 2026-12-12
 updatedDate: 2026-12-12
 slot: am
-draft: true
 tags: [banking, fraud, voice-phishing, consumer-protection, account-restrictions]
 tracked: [phishing-objection-review-days]
 lastVerified: 2026-11-21

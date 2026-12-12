@@ -3,7 +3,6 @@ title: 'What Counts as a Business Expense in Korea'
 description: 'Cash, a personal card and a Saturday are all fine. What is not fine is a bank withdrawal with nothing behind it, or a fine paid from the business account.'
 category: business
 publishDate: 2026-12-10
-draft: true
 updatedDate: 2026-12-10
 tags: [business, tax, sole-proprietor, bookkeeping, freelancing]
 sources:

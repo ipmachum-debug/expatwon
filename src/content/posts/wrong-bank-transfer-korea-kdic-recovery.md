@@ -5,7 +5,6 @@ category: banking
 publishDate: 2026-12-11
 updatedDate: 2026-12-11
 slot: am
-draft: true
 tags: [banking, transfers, fraud, consumer-protection, kdic]
 tracked: [kdic-mistaken-transfer-max, kdic-mistaken-transfer-window]
 lastVerified: 2026-11-21
