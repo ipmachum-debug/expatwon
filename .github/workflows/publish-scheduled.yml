@@ -42,12 +42,10 @@ name: Publish scheduled posts
 # delays of zero to seven hours: every case has an attempt landing in
 # window for both slots.
 #
-# The slot comes from WHICH CRON FIRED, never from the wall clock. GitHub
-# delivers these hours late and a clock-based rule read a delayed morning
-# run landing at 14:10 KST as "it is afternoon, serve pm" and released the
-# afternoon post three hours early. The cron expression is the only thing
-# that still says what the run was meant to do. The clock is consulted only
-# to REFUSE work that has arrived too late to belong to its slot.
+# Which slot a run serves, and the time window that refuses late work, live in
+# scripts/publish-window.sh so they can be tested without waiting for GitHub:
+# npm run test:publish replays late-evening, after-midnight, repeated and
+# racing runs against a throwaway fixture.
 
 on:
   schedule:
@@ -77,7 +75,13 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
+      # Check out main as it is NOW, not the commit the schedule event was
+      # created on. A run delivered hours late would otherwise start from a
+      # main that predates an earlier run's publish commit, flip the same
+      # drafts again and fail on push.
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
@@ -85,55 +89,23 @@ jobs:
 
       - name: Decide which slot this run serves
         id: slot
-        run: |
-          schedule='${{ github.event.schedule }}'
-          manual='${{ github.event.inputs.slot }}'
-          if [ -n "$manual" ]; then
-            # A person asking for a slot by hand has a reason. No window check.
-            echo "slot=$manual" >> "$GITHUB_OUTPUT"
-            echo "Serving the $manual slot from manual dispatch, at $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
-            exit 0
-          fi
-          if [ -z "$schedule" ]; then
-            echo "::error::no slot input and no schedule — refusing to guess"
-            exit 1
-          fi
-          # Second field of the cron is the UTC hour. Only the morning block
-          # is scheduled; anything else means the crons and this case have
-          # drifted apart, which is worth failing on rather than guessing.
-          case "$(echo "$schedule" | awk '{print $2}')" in
-            20|21|22|23|0|1)   slot=am; lo=7;  hi=23 ;;
-            *)          echo "::error::unrecognised schedule '$schedule'"; exit 1 ;;
-          esac
-          # A delay of a few hours is survivable — a post going out at 20:00
-          # instead of 15:00 is merely a late post. A delay that crosses
-          # midnight KST is not: "today" has moved on, and the run would
-          # release tomorrow's post in the small hours. So each slot has a
-          # window in Korean local time, and a run landing outside its own
-          # window publishes nothing and leaves the work to the next attempt.
-          # This reads the clock to REFUSE work, never to choose which work.
-          #
-          # The upper bound was 14:00 KST until 2026-12-12, when the scheduler's
-          # delay grew past it. Every attempt on 12-10 arrived 17:48-00:25 KST
-          # and every one on 12-11 arrived 19:09-01:29 KST, so all fourteen were
-          # refused and three days of posts sat unpublished behind green runs.
-          # With no pm slot left there is nothing to protect between 14:00 and
-          # midnight; the bound that matters is midnight, so it sits at 23.
-          hour=$(TZ=Asia/Seoul date +%-H)
-          if [ "$hour" -lt "$lo" ] || [ "$hour" -gt "$hi" ]; then
-            echo "::warning::$slot run from cron '$schedule' landed at ${hour}:00 KST, outside its ${lo}:00-${hi}:59 window — skipping"
-            echo "slot=" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          echo "slot=$slot" >> "$GITHUB_OUTPUT"
-          echo "Serving the $slot slot from cron '$schedule', at $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          MANUAL_SLOT: ${{ github.event.inputs.slot }}
+        run: scripts/publish-window.sh
 
       - name: Publish any draft whose date has arrived
         id: flip
         if: steps.slot.outputs.slot != ''
         run: |
-          node scripts/publish-due-drafts.mjs --slot=${{ steps.slot.outputs.slot }} | tee out.txt
+          set -o pipefail
+          node scripts/publish-due-drafts.mjs --slot=${{ steps.slot.outputs.slot }} --today=${{ steps.slot.outputs.today }} | tee out.txt
           echo "count=$(grep -oP '::count::\K\d+' out.txt)" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Publish run for ${{ steps.slot.outputs.today }} (KST)"
+            echo
+            grep -E '^(published|nothing due)' out.txt | sed 's/^/- /'
+          } >> "$GITHUB_STEP_SUMMARY"
           rm out.txt
 
       - name: Install dependencies
@@ -154,6 +126,4 @@ jobs:
         run: |
           git config user.name  'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add src/content/posts
-          git commit -m "post: publish ${{ steps.slot.outputs.slot }} guide(s) for $(TZ=Asia/Seoul date +%Y-%m-%d)"
-          git push
+          scripts/publish-commit-push.sh ${{ steps.slot.outputs.slot }} ${{ steps.slot.outputs.today }}

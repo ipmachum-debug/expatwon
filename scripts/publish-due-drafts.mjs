@@ -25,6 +25,12 @@
  *   node scripts/publish-due-drafts.mjs                # morning slot
  *   node scripts/publish-due-drafts.mjs --slot=pm      # afternoon slot
  *   node scripts/publish-due-drafts.mjs --dry          # report only
+ *   node scripts/publish-due-drafts.mjs --today=2026-12-12
+ *
+ * `--today` is how the workflow hands over the KST date it read at the same
+ * instant as its time-window check. Reading the clock again here would let a
+ * run that passed the check at 23:59:59 compute tomorrow's date a second later
+ * and release tomorrow's post just after midnight.
  */
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -39,12 +45,19 @@ if (!['am', 'pm'].includes(slotArg)) {
 }
 
 /** Today in Asia/Seoul as YYYY-MM-DD, so a date string compares lexically. */
-const today = new Intl.DateTimeFormat('en-CA', {
-  timeZone: 'Asia/Seoul',
-  year: 'numeric',
-  month: '2-digit',
-  day: '2-digit',
-}).format(new Date());
+const todayArg = process.argv.find((a) => a.startsWith('--today='))?.split('=')[1];
+if (todayArg !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(todayArg)) {
+  console.error(`bad --today "${todayArg}" — expected YYYY-MM-DD`);
+  process.exit(1);
+}
+const today =
+  todayArg ??
+  new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Seoul',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date());
 
 const published = [];
 
