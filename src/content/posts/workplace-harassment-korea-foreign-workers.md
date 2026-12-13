@@ -5,7 +5,6 @@ category: employment
 publishDate: 2026-12-13
 updatedDate: 2026-12-13
 slot: am
-draft: true
 tags: [employment, workplace-harassment, labor-standards-act, foreign-workers, retaliation]
 tracked: [workplace-harassment-employer-threshold, harassment-retaliation-criminal-fine]
 lastVerified: 2026-11-21
