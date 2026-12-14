@@ -5,7 +5,6 @@ category: employment
 publishDate: 2026-12-14
 updatedDate: 2026-12-14
 slot: am
-draft: true
 tags: [employment, parental-leave, employment-insurance, foreign-workers, benefits]
 tracked: [employment-insurance-insured-unit-days, parental-leave-ceiling-first-three-months, parental-leave-ceiling-month-seven-on, maternity-benefit-ceiling-30-days]
 lastVerified: 2026-11-21
