@@ -5,7 +5,6 @@ category: study
 publishDate: 2026-12-15
 updatedDate: 2026-12-15
 slot: am
-draft: true
 tags: [study, schools, children, enrollment, foreign-residents]
 lastVerified: 2026-11-21
 sources:
