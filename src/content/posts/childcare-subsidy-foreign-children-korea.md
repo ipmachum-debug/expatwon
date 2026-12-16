@@ -5,7 +5,6 @@ category: cost-of-living
 publishDate: 2026-12-16
 updatedDate: 2026-12-16
 slot: am
-draft: true
 tags: [cost-of-living, childcare, children, subsidies, foreign-residents]
 tracked: [childcare-fee-support-age-0, childcare-fee-support-age-3-5, incheon-foreign-child-childcare-subsidy, seoul-foreign-child-childcare-share]
 lastVerified: 2026-11-21
