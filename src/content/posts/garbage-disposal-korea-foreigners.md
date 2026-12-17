@@ -5,7 +5,6 @@ category: cost-of-living
 publishDate: 2026-12-17
 updatedDate: 2026-12-17
 slot: am
-draft: true
 tags: [cost-of-living, waste, recycling, housing, moving]
 tracked: [incheon-20l-waste-bag-price, food-waste-rfid-rate]
 lastVerified: 2026-11-21
