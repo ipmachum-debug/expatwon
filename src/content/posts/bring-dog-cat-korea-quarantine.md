@@ -5,7 +5,6 @@ category: cost-of-living
 publishDate: 2026-12-18
 updatedDate: 2026-12-18
 slot: am
-draft: true
 tags: [cost-of-living, pets, quarantine, arrival, moving]
 tracked: [pet-import-quarantine-fee, rabies-antibody-import-threshold]
 lastVerified: 2026-11-21
