@@ -5,7 +5,6 @@ category: visas
 publishDate: 2026-12-19
 updatedDate: 2026-12-19
 slot: am
-draft: true
 tags: [visas, f-4, employment, overseas-koreans, work-permission]
 tracked: [f4-restricted-occupations-count]
 lastVerified: 2026-11-21
