@@ -5,7 +5,6 @@ category: visas
 publishDate: 2026-12-20
 updatedDate: 2026-12-20
 slot: am
-draft: true
 tags: [visas, overstay, immigration, penalties, extensions]
 tracked: [overstay-penalty-under-one-month]
 lastVerified: 2026-11-21
