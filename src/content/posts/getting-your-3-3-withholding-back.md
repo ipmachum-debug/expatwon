@@ -5,7 +5,6 @@ category: business
 publishDate: 2026-12-21
 updatedDate: 2026-12-21
 slot: am
-draft: true
 tags: [business, tax, freelancers, withholding, refunds]
 tracked: [amended-return-claim-window]
 lastVerified: 2026-11-21
