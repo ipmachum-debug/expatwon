@@ -5,7 +5,6 @@ category: business
 publishDate: 2026-12-22
 updatedDate: 2026-12-22
 slot: am
-draft: true
 tags: [business, pension, irp, tax-credit, leaving-korea]
 tracked: [pension-account-credit-limit, pension-early-withdrawal-tax-rate, foreign-worker-flat-tax-rate]
 lastVerified: 2026-12-05
