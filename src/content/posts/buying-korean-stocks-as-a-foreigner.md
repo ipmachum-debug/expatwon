@@ -5,7 +5,6 @@ category: banking
 publishDate: 2026-12-23
 updatedDate: 2026-12-23
 slot: am
-draft: true
 tags: [banking, investing, stocks, dividend-tax, capital-gains]
 tracked: [dividend-withholding-resident-rate, financial-income-comprehensive-threshold, overseas-stock-gains-basic-deduction]
 lastVerified: 2026-12-05
