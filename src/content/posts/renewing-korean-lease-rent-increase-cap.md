@@ -5,7 +5,6 @@ category: cost-of-living
 publishDate: 2026-12-24
 updatedDate: 2026-12-24
 slot: am
-draft: true
 tags: [cost-of-living, housing, lease, jeonse, tenant-rights]
 tracked: [lease-renewal-increase-cap, tacit-renewal-termination-effective-period]
 lastVerified: 2026-12-05
