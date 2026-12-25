@@ -5,7 +5,6 @@ category: cars
 publishDate: 2026-12-25
 updatedDate: 2026-12-25
 slot: am
-draft: true
 tags: [cars, traffic-fines, rental-cars, driving, penalties]
 tracked: [speeding-camera-penalty-minor, public-order-penalty-late-surcharge-max]
 lastVerified: 2026-12-05
