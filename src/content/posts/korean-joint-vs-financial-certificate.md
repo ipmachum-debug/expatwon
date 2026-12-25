@@ -5,7 +5,6 @@ category: banking
 publishDate: 2026-12-26
 updatedDate: 2026-12-26
 slot: am
-draft: true
 tags: [banking, digital-certificate, hometax, government24, identity-verification]
 tracked: [joint-certificate-banking-validity, financial-certificate-validity, general-purpose-joint-certificate-fee]
 lastVerified: 2026-12-05
