@@ -5,7 +5,6 @@ category: insurance
 publishDate: 2026-12-27
 updatedDate: 2026-12-27
 slot: am
-draft: true
 tags: [insurance, nhis, health-screening, healthcare, foreign-workers]
 tracked: [cancer-screening-patient-share, health-exam-refusal-penalty-employee, health-exam-omission-penalty-employer]
 lastVerified: 2026-12-05
