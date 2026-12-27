@@ -5,7 +5,6 @@ category: business
 publishDate: 2026-12-28
 updatedDate: 2026-12-28
 slot: am
-draft: true
 tags: [business, capital-gains, property, tax-residency, leaving-korea]
 tracked: [one-home-exemption-price-threshold, one-home-long-term-deduction-max, property-capital-gains-basic-deduction, tax-residency-day-threshold]
 lastVerified: 2026-12-05
